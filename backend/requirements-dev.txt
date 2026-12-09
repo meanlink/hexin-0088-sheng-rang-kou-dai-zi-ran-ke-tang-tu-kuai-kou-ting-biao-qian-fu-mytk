@@ -1,0 +1,5 @@
+# 测试与本地开发额外依赖（运行时只需要 requirements.txt）。
+# conftest 用 fakeredis 替身，跑 pytest 不必启动真实 Redis；仍需一个可连的 PostgreSQL。
+pytest==8.3.5
+httpx==0.29.0
+fakeredis==2.41.0
